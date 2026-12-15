@@ -10,6 +10,13 @@ One line: the text message a fridge would send its owner at 3am.
 
 86 characters — inside the contest's 160-character gate.
 
+## Reading it aloud
+
+Four beats, each shorter than the last breath: the time, the warning,
+the redirect, the offer. The lowercase is load-bearing — capitalised,
+it reads like an ad; lowercase, it reads like someone who has been
+standing in the kitchen light for years, waiting to be chosen.
+
 ## Why this line
 
 Written against the judge's brief, in its order: funny first, then
